@@ -4,4 +4,4 @@ Welcome to the advgamedev-s23-intothefire wiki!
 
 [[Player Actions]]
 
-[[Art and Artstyle References and Examples]]
+[[Art and Artstyle  - References and Examples]]
