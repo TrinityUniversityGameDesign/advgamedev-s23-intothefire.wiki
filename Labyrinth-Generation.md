@@ -1,3 +1,6 @@
+[[Home]]
+
+
 ### Overall Labyrinth Generation
 
 
