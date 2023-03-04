@@ -1,4 +1,22 @@
-The labyrinth is composed of trial rooms connected by corridors. Trial rooms have an objective to be completed within them, and while the objective is active the entrances to it are sealed, preventing players from exiting or entering. Trial rooms come in various types with various rewards, but some dungeon elements can be found in multiple types of trial rooms.
-
+The labyrinth is composed of trial rooms connected by corridors. Trial rooms have an objective to be completed within them, and while the objective is active the entrances to it are sealed, preventing players from exiting or entering. Trial rooms come in various types with various rewards, but some dungeon elements can be found in multiple types of trial rooms. 
 [[Home]]
+
+## Types of Trial Rooms
+
+### Combat
+Combat trial rooms are arena-like in layout and have enemies within them. Defeating all enemies is required to complete the room. Some Combat rooms have multiple waves of enemies which will spawn as enemies in the room are killed, but the more enemies a room has in total the better the reward will be.
+
+### Hunter
+Hunter rooms are similar to combat rooms, but instead of killing all enemies being the focus, there are instead is a special type of enemy which appears in the room. Multiple of these will spawn and the goal is to kill all of them within an allotted time limit. The room ends either by killing all of them or when time runs out. Other enemy types can appear in these rooms, but they only serve as distractions/obstacles and will die automatically when the room is finished.
+
+The "hunted" enemy type should be small, nimble, cowardly, and emit a glow to be easy to spot.
+
+### Boss
+Very similar to a Combat room, but contains a singular but very powerful and dangerous Boss enemy which yields an equally powerful reward. These rooms will be highly desirable meaning players will likely be racing to reach a Boss room before others do. 
+
+### Platformer
+Large but linear rooms which are cleared by reaching an end-goal within the room by platforming through obstacles and traps. Enemies may appear in these rooms to get in your way but are optional (like in Hunter rooms).
+
+### Time Trial
+Same as a Platformer room, but with a time limit. Failing to reach the goal by before the time runs out will deny you a reward, but reaching the goal gives a better reward than a normal Platformer room.
 
