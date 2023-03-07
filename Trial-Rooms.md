@@ -14,19 +14,22 @@ Hunter rooms are similar to combat rooms, but instead of killing all enemies bei
 The "hunted" enemy type should be small, nimble, cowardly, and emit a glow to be easy to spot.
 
 #### Boss 
-Very similar to a Combat room, but contains a singular but very powerful and dangerous Boss enemy which yields an equally powerful reward. These rooms will be highly desirable meaning players will likely be racing to reach a Boss room before others do. 
+Very similar to a Combat room, but contains a singular but very powerful and dangerous Boss enemy. These rooms will be highly desirable meaning players will likely be racing to reach a Boss room before others do. These rooms will not spawn near the center of the dungeon. If we have item tiers, this room will give a high-tier item.
 
 ### Platformer 
 Large but linear rooms which are cleared by reaching an end-goal within the room by platforming through obstacles and traps. Enemies may appear in these rooms to get in your way but are optional (like in Hunter rooms).
 
 #### Time Trial 
-Same as a Platformer room, but with a time limit. Failing to reach the goal by before the time runs out will deny you a reward, but reaching the goal gives a better reward than a normal Platformer room.
+Same as a Platformer room, but with a time limit. Failing to reach the goal by before the time runs out will deny you a reward. If we have item tiers, this room will give a high-tier item.
 
 ### Survival
 Rooms with a timer that runs down, and unkillable enemies you have to avoid. When the timer runs out the enemies go away and you get a reward.
 
 ### Free Item
 Room with a free item in it, no extra fluff. Should not be too common but act as a breather.
+
+### Health Shrine
+Peaceful room which restores the players HP (if we have Mana, then restore that also).
 
 ### Scavenger Hunt
 Rooms with an item hidden inside some object, in order to find it you have to destroy objects until you find it.
