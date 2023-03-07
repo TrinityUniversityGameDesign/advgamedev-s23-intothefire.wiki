@@ -16,20 +16,19 @@ Labyrinth events are periodic events that take place on a global scale, impactin
 * The Floor Is Lava
    * Lava begins to flood the labyrinth. Players must jump every 10 seconds or die. 
 
-
 **Examples of some Mini events that could take place**
 * Mini-Boss Event Room
    * Teleports players to individual rooms where they must complete a DPS challenge to kill a mini-boss the fastest, gaining rewards based on their completion. 
 * Team Hunt
    * Players are randomly assigned a partner and must race through a series of challenges to complete the event fastest. 
 
-**Examples of some Long events that could take place.**
+**Examples of some Major events that could take place.**
 * Scavenger Hunt
    * Retrieve objects by completing different types of rooms. Obtain all the items fastest to win the mini-game. 
 * Traveling boss that drops loot upon dealing damage thresholds?
 
 ## Extra Labyrinth Points of Interest
-* Shops in between labyrinth (Needs some form of currency obtainable in the labyrinth)
+* Shops in between labyrinth - items you can buy only effect the other players. (Needs some form of currency obtainable in the labyrinth, kill other players to get currency, sell augments to get currency)
 * Traps -> Maneuver around them or experience a "death"
 
 ## Trial Room Specification
