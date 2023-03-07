@@ -40,3 +40,9 @@ Rooms with an item hidden inside some object, in order to find it you have to de
 #### RNGesus Shrine
 Room which some sort of shrine triggers some random effect, does not always give a reward, the effect might apply to other rooms in the dungeon.
 
+
+
+***
+
+# Traps & Obstacles
+
