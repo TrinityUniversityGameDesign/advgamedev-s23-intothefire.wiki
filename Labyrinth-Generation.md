@@ -8,6 +8,12 @@ TODO There should be pathways throughout the labyrinth that allow for traversal 
 
 [Good Example of Explorable Rooms](https://youtu.be/alf-GIgWrR0?t=155)
 
+### Labyrinth Events
+Labyrinth events are periodic events that take place on a global scale, impacting the gameplay of each player. They should be accomplishable by every player regardless of stage, and should take about 30 seconds to complete. 
+Examples of some events that could take place
+* Mini-Boss event room
+* * Teleports players to individual rooms where they must complete a DPS challenge to kill a mini-boss the fastest, gaining rewards based on their completion. 
+
 
 ### [[Trial Rooms]]
 ## Specification
