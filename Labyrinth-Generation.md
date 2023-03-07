@@ -11,20 +11,24 @@ TODO There should be pathways throughout the labyrinth that allow for traversal 
 ### Labyrinth Events
 Labyrinth events are periodic events that take place on a global scale, impacting the gameplay of each player. They should be accomplishable by every player regardless of stage, and should take about 30 seconds to complete. Some may be challenges against other players (asynchronously or not), independently completed events, etc. After a notification appears on screen, players should be teleported to a different space to complete all events, and awarded 3 seconds of immunity upon re-entering the labyrinth. Events can be Mini (Taking 1-2 minutes) or Major (Happening over the whole game or 5 minutes) or Micro (10 seconds). Mini events pause the game timer and teleport the players outside of the arena in some form or fashion. Micro and Major events happen concurrently with Labyrinth Exploration.
 
-**Examples of some Quick events that could take place**
+
+**Examples of some Micro Events that could take place**
+* The Floor Is Lava
+   * Lava begins to flood the labyrinth. Players must jump every 10 seconds or die. 
+
+
+**Examples of some Mini events that could take place**
 * Mini-Boss Event Room
    * Teleports players to individual rooms where they must complete a DPS challenge to kill a mini-boss the fastest, gaining rewards based on their completion. 
-* The Floor Is Lava
-   * Lava begins to flood the labyrinth. Each player must complete a QTE-esque procedure in order to survive the lava. 
 * Team Hunt
    * Players are randomly assigned a partner and must race through a series of challenges to complete the event fastest. 
 
 **Examples of some Long events that could take place.**
 * Scavenger Hunt
    * Retrieve objects by completing different types of rooms. Obtain all the items fastest to win the mini-game. 
+* Traveling boss that drops loot upon dealing damage thresholds?
 
 ## Extra Labyrinth Points of Interest
-* Traveling mini-boss/boss that drops loot upon dealing damage thresholds?
 * Shops in between labyrinth (Needs some form of currency obtainable in the labyrinth)
 * Traps -> Maneuver around them or experience a "death"
 
