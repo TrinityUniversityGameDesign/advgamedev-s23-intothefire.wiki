@@ -9,7 +9,7 @@ TODO There should be pathways throughout the labyrinth that allow for traversal 
 [Good Example of Explorable Rooms](https://youtu.be/alf-GIgWrR0?t=155)
 
 ### Labyrinth Events
-Labyrinth events are periodic events that take place on a global scale, impacting the gameplay of each player. They should be accomplishable by every player regardless of stage, and should take about 30 seconds to complete. Some may be challenges against other players (asynchronously or not), independently completed events, etc. Players should be teleported to a different space to complete all events, and awarded 3 seconds of immunity upon re-entering the labyrinth. Events can be Quick (Taking 30 seconds or so) or Long (Happening over the whole game or 5 minutes). 
+Labyrinth events are periodic events that take place on a global scale, impacting the gameplay of each player. They should be accomplishable by every player regardless of stage, and should take about 30 seconds to complete. Some may be challenges against other players (asynchronously or not), independently completed events, etc. After a notification, players should be teleported to a different space to complete all events, and awarded 3 seconds of immunity upon re-entering the labyrinth. Events can be Quick (Taking 30 seconds or so) or Long (Happening over the whole game or 5 minutes). 
 
 **Examples of some Quick events that could take place**
 * Mini-Boss Event Room
