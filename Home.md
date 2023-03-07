@@ -6,8 +6,8 @@ Into the Fire is a couch co-op casual multiplayer roguelite game that prides its
 
 ## Technical Specification
 
-### Game States
-* Labyrinth_Explore,
+**Game States**
+* Labyrinth_Explore
 * Showdown
 * Lobby
 * Paused
