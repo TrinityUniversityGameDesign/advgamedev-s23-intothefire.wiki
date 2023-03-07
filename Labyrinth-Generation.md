@@ -6,7 +6,7 @@ Labyrinths generate in an N by N grid of uniform size where N is odd. Each edge 
 
 TODO 
 * There should be pathways throughout the labyrinth that allow for traversal without going through a room. 
-* Should players be allowed to complete rooms that have already been completed by another player.
+* Should players be allowed to complete rooms that have already been completed by another player?
 * Should players be allowed to enter rooms that are currently being completed by another player?
 
 [Good Example of Explorable Rooms](https://youtu.be/alf-GIgWrR0?t=155)
