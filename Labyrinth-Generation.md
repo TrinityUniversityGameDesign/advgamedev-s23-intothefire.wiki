@@ -4,4 +4,4 @@
 ### Overall Labyrinth Generation
 
 
-### Trail Room Generation and Specification
+### [[Trial Rooms]]
