@@ -51,3 +51,4 @@ Room which some sort of shrine triggers some random effect, does not always give
 - mines
 - spikes out of the ground?
 - platformer with change of getting crushed like in super mario bros
+- bricks fall out of the ceiling onto players
