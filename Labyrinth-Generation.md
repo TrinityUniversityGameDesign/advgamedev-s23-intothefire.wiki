@@ -1,14 +1,17 @@
 [[Home]]
 
 
-### Overall Labyrinth Generation
-Labyrinths generate in an N by N grid of uniform size. Each edge of the labyrinth contains a start room that is in the same position on each side (i.e. 4 rooms from the leftmost corner). Players begin here, and are offered 3 doors to proceed towards in. In each subsequent room, players should be offered 3 pathways to continue. Each room indicates whether they have been completed or not. 
+# Overall Labyrinth Generation
+Labyrinths generate in an N by N grid of uniform size where N is odd. Each edge of the labyrinth contains a start room that is in the same position on each side (i.e. 4 rooms from the leftmost corner). Players begin here, and are offered 3 doors to proceed towards in. In each subsequent room, players should be offered 3 pathways to continue. Each room indicates whether they have been completed or not.
 
 TODO There should be pathways throughout the labyrinth that allow for traversal without going through a room. 
 
 [Good Example of Explorable Rooms](https://youtu.be/alf-GIgWrR0?t=155)
 
-### Labyrinth Events
+## Center Rooms
+Upon completing the center room first, players unlock a Super-Smash-Bros-esque super room. 
+
+## Labyrinth Events
 Labyrinth events are periodic events that take place on a global scale, impacting the gameplay of each player. They should be accomplishable by every player regardless of stage, and should take about 30 seconds to complete. Some may be challenges against other players (asynchronously or not), independently completed events, etc. After a notification appears on screen, players should be teleported to a different space to complete all events, and awarded 3 seconds of immunity upon re-entering the labyrinth. Events can be Side (Taking 1-2 minutes) or Major (Happening over the whole game or 5 minutes) or Micro (10 seconds). Side events pause the game timer and teleport the players outside of the arena in some form or fashion. Micro and Major events happen concurrently with Labyrinth Exploration.
 
 
