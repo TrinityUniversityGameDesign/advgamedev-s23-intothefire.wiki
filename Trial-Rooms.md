@@ -18,6 +18,8 @@ Very similar to a Combat room, but contains a singular but very powerful and dan
 
 ### Platformer 
 Large but linear rooms which are cleared by reaching an end-goal within the room by platforming through obstacles and traps. Enemies may appear in these rooms to get in your way but are optional (like in Hunter rooms).
+Platformer room needs to know how far the player can jump - hard rooms would have platforms at distance at the limit of what can be jumped, while easy rooms have platforms at a distance much less than the max. 
+Also if a player can't complete a platformer, then there probably should be some way to allow the player to die to escape the room.
 
 #### Time Trial 
 Same as a Platformer room, but with a time limit. Failing to reach the goal by before the time runs out will deny you a reward. If we have item tiers, this room will give a high-tier item.
