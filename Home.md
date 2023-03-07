@@ -11,4 +11,6 @@ Into the Fire is a couch co-op casual multiplayer roguelite game that prides its
 
 [[Player Actions]]
 
+[[Player Advancement]]
+
 [[Art and Artstyle  - References and Examples]]
