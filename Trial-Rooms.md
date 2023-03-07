@@ -46,3 +46,8 @@ Room which some sort of shrine triggers some random effect, does not always give
 
 # Traps & Obstacles
 
+## Traps
+
+- mines
+- spikes out of the ground?
+- platformer with change of getting crushed like in super mario bros
