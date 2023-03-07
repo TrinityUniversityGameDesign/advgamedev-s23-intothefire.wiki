@@ -29,6 +29,10 @@ Labyrinth events are periodic events that take place on a global scale, impactin
    * Teleports players to individual rooms where they must complete a DPS challenge to kill a mini-boss the fastest, gaining rewards based on their completion. 
 * Team Hunt
    * Players are randomly assigned a partner and must race through a series of challenges to complete the event fastest. 
+* Spleef
+   * Players are in a room where the floor falls away over time and players must stay alive as long as they can.
+* Skirmish
+   * A smaller-scale final showdown.
 
 **Examples of some Major events that could take place.**
 * Scavenger Hunt
