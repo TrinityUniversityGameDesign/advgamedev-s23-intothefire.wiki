@@ -14,6 +14,8 @@ Into the Fire is a couch co-op casual multiplayer roguelite game that prides its
 * GameOver
 * Event_In_Progress
 
+# Table of Contents
+
 [[Labyrinth Generation]]
 
 [[Trial Rooms]]
