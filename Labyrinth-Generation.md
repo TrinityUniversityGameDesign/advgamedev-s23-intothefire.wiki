@@ -9,10 +9,18 @@ TODO There should be pathways throughout the labyrinth that allow for traversal 
 [Good Example of Explorable Rooms](https://youtu.be/alf-GIgWrR0?t=155)
 
 ### Labyrinth Events
-Labyrinth events are periodic events that take place on a global scale, impacting the gameplay of each player. They should be accomplishable by every player regardless of stage, and should take about 30 seconds to complete. 
-Examples of some events that could take place
+Labyrinth events are periodic events that take place on a global scale, impacting the gameplay of each player. They should be accomplishable by every player regardless of stage, and should take about 30 seconds to complete. Some may be challenges against other players (asynchronously or not), independently completed events, etc. Players should be teleported to a different space to complete all events, and awarded 3 seconds of immunity upon re-entering the labyrinth. Events can be Quick (Taking 30 seconds or so) or Long (Happening over the whole game or 5 minutes). 
+Examples of some Quick events that could take place
 * Mini-Boss Event Room
- * Teleports players to individual rooms where they must complete a DPS challenge to kill a mini-boss the fastest, gaining rewards based on their completion. 
+   * Teleports players to individual rooms where they must complete a DPS challenge to kill a mini-boss the fastest, gaining rewards based on their completion. 
+* The Floor Is Lava
+   * Lava begins to flood the labyrinth. Each player must complete a QTE-esque procedure in order to survive the lava. 
+* Team Hunt
+   * Players are randomly assigned a partner and must race through a series of challenges to complete the event fastest. 
+
+Examples of some Long events that could take place.
+* Scavenger Hunt
+   * Retrieve objects by completing different types of rooms. Obtain all the items fastest to win the mini-game. 
 
 
 ### [[Trial Rooms]]
