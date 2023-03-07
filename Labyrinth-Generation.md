@@ -4,7 +4,10 @@
 # Overall Labyrinth Generation
 Labyrinths generate in an N by N grid of uniform size where N is odd. Each edge of the labyrinth contains a start room that is in the same position on each side (i.e. 4 rooms from the leftmost corner). Players begin here, and are offered 3 doors to proceed towards in. In each subsequent room, players should be offered 3 pathways to continue. Each room indicates whether they have been completed or not.
 
-TODO There should be pathways throughout the labyrinth that allow for traversal without going through a room. 
+TODO 
+* There should be pathways throughout the labyrinth that allow for traversal without going through a room. 
+* Should players be allowed to complete rooms that have already been completed by another player.
+* Should players be allowed to enter rooms that are currently being completed by another player?
 
 [Good Example of Explorable Rooms](https://youtu.be/alf-GIgWrR0?t=155)
 
