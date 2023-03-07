@@ -9,7 +9,7 @@ TODO There should be pathways throughout the labyrinth that allow for traversal 
 [Good Example of Explorable Rooms](https://youtu.be/alf-GIgWrR0?t=155)
 
 ### Labyrinth Events
-Labyrinth events are periodic events that take place on a global scale, impacting the gameplay of each player. They should be accomplishable by every player regardless of stage, and should take about 30 seconds to complete. Some may be challenges against other players (asynchronously or not), independently completed events, etc. After a notification appears on screen, players should be teleported to a different space to complete all events, and awarded 3 seconds of immunity upon re-entering the labyrinth. Events can be Mini (Taking 1-2 minutes) or Major (Happening over the whole game or 5 minutes) or Micro (10 seconds). Mini events pause the game timer and teleport the players outside of the arena in some form or fashion. Micro and Major events happen concurrently with Labyrinth Exploration.
+Labyrinth events are periodic events that take place on a global scale, impacting the gameplay of each player. They should be accomplishable by every player regardless of stage, and should take about 30 seconds to complete. Some may be challenges against other players (asynchronously or not), independently completed events, etc. After a notification appears on screen, players should be teleported to a different space to complete all events, and awarded 3 seconds of immunity upon re-entering the labyrinth. Events can be Side (Taking 1-2 minutes) or Major (Happening over the whole game or 5 minutes) or Micro (10 seconds). Side events pause the game timer and teleport the players outside of the arena in some form or fashion. Micro and Major events happen concurrently with Labyrinth Exploration.
 
 
 **Examples of some Micro Events that could take place**
@@ -18,7 +18,7 @@ Labyrinth events are periodic events that take place on a global scale, impactin
 * Meteors
    * Spawn meteors from the sky to impact the labyrinth at random locations.
 
-**Examples of some Mini events that could take place**
+**Examples of some Side events that could take place**
 * Mini-Boss Event Room
    * Teleports players to individual rooms where they must complete a DPS challenge to kill a mini-boss the fastest, gaining rewards based on their completion. 
 * Team Hunt
