@@ -23,6 +23,7 @@ Examples of some Long events that could take place.
    * Retrieve objects by completing different types of rooms. Obtain all the items fastest to win the mini-game. 
 
 
-### [[Trial Rooms]]
-## Specification
+
+## Trial Room Specification
+[[Trial Rooms]]
 Trial rooms have a number of factors that are consistent throughout the trial rooms. Difficulty increases as players delve towards the center of the labyrinth. Trial rooms lock upon entering, forbidding other players from entering until it is completed. Once a trial is completed, no other player can access that room. 
