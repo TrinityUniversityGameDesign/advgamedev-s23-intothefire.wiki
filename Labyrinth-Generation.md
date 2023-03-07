@@ -15,6 +15,8 @@ Labyrinth events are periodic events that take place on a global scale, impactin
 **Examples of some Micro Events that could take place**
 * The Floor Is Lava
    * Lava begins to flood the labyrinth. Players must jump every 10 seconds or die. 
+* Meteors
+   * Spawn meteors from the sky to impact the labyrinth at random locations.
 
 **Examples of some Mini events that could take place**
 * Mini-Boss Event Room
