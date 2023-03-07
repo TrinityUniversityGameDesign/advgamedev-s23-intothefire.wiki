@@ -1,6 +1,6 @@
 [[Home]]
 
-## [Player style]
+##Player style
 The intention for player characters is that they're simple yet easily identifiable due to a few defining features. The goal is for the characters to be technically low poly, but detailed enough to where there aren't any hard, blocky edges- there are allowed to be cube-like shapes, but they should have rounded edges at least. They're not quite chibi, but more cartoonish with more reasonable proportions. For example, we're looking for more of a gen 5 pokemon trainer rather than a gen 4 pokemon trainer. Design inspiration Drew likes is old Capcom titles such as Powerstone and Megaman Legends, as well as Final Fantasy Explorers. These games have simple character meshes with colorful textures that carry the player detail.
 
 In terms of character theming and what ideas we can use for a player, go wild with it. If you can come up with a reason why that character could be in the labyrinth, it works.
