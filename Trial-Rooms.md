@@ -25,15 +25,18 @@ Same as a Platformer room, but with a time limit. Failing to reach the goal by b
 ### Survival
 Rooms with a timer that runs down, and unkillable enemies you have to avoid. When the timer runs out the enemies go away and you get a reward.
 
-### Free Item
-Room with a free item in it, no extra fluff. Should not be too common but act as a breather.
+### Breather
+A room with no enemies or combat which acts as a respite. Should be a bit rarer than other rooms.
 
-### Health Shrine
+#### Free Item
+Room with a free item in it, no extra fluff. 
+
+#### Health Shrine
 Peaceful room which restores the players HP (if we have Mana, then restore that also).
 
-### Scavenger Hunt
+#### Scavenger Hunt
 Rooms with an item hidden inside some object, in order to find it you have to destroy objects until you find it.
 
-### RNGesus 
+#### RNGesus Shrine
 Room which some sort of shrine triggers some random effect, does not always give a reward, the effect might apply to other rooms in the dungeon.
 
