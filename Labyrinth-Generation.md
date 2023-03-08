@@ -23,6 +23,8 @@ Labyrinth events are periodic events that take place on a global scale, impactin
    * Lava begins to flood the labyrinth. Players must jump every 10 seconds or die. 
 * Meteors
    * Spawn meteors from the sky to impact the labyrinth at random locations.
+* Snow / Acid
+   * For snow, this would slow down movement over a particular area. Similar to snow, the acid will do damage per second exposed. -- Added By Larry
 
 **Examples of some Side events that could take place**
 * Mini-Boss Event Room
@@ -40,9 +42,10 @@ Labyrinth events are periodic events that take place on a global scale, impactin
 * Traveling boss that drops loot upon dealing damage thresholds?
 
 ## Extra Labyrinth Points of Interest
-* Shops in between labyrinth - items you can buy only effect the other players. (Needs some form of currency obtainable in the labyrinth, kill other players to get currency, sell augments to get currency)
+* Shops in between labyrinth - items you can buy only affect the other players. (Needs some form of currency obtainable in the labyrinth, kill other players to get currency, sell augments to get currency)
 * Traps -> Maneuver around them or experience a "death"
+* Power-Up for health and buffs -- Added by Larry
 
 ## Trial Room Specification
 [[Trial Rooms]]
-Trial rooms have a number of factors that are consistent throughout the trial rooms. Difficulty increases as players delve towards the center of the labyrinth. Trial rooms lock upon entering, forbidding other players from entering until it is completed. Once a trial is completed, no other player can access that room. 
+Trial rooms have a number of factors that are consistent throughout the trial rooms. Difficulty increases as players delve toward the center of the labyrinth. Trial rooms lock upon entering, forbidding other players from entering until it is completed. Once a trial is completed, no other player can access that room. 
