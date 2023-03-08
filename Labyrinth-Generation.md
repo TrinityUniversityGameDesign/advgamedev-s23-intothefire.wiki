@@ -23,8 +23,10 @@ Labyrinth events are periodic events that take place on a global scale, impactin
    * Lava begins to flood the labyrinth. Players must jump every 10 seconds or die. 
 * Meteors
    * Spawn meteors from the sky to impact the labyrinth at random locations.
-* Snow / Acid
+* Snow / Acid Piles
    * For snow, this would slow down movement over a particular area. Similar to snow, the acid will do damage per second exposed. -- Added By Larry
+* Portal Gates in pathways 
+   * This would be placed around the labyrinth and act as a pathway in a different part of the arena. Similar to Portal. -- Added by Larry
 
 **Examples of some Side events that could take place**
 * Mini-Boss Event Room
