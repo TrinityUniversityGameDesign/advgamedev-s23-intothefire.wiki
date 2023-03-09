@@ -8,11 +8,6 @@ The labyrinth is composed of trial rooms connected by corridors. Trial rooms hav
 ### Combat 
 Combat trial rooms are arena-like in layout and have enemies within them. Defeating all enemies is required to complete the room. Some Combat rooms have multiple waves of enemies which will spawn as enemies in the room are killed, but the more enemies a room has in total the better the reward will be.
 
-#### Hunter 
-Hunter rooms are similar to combat rooms, but instead of killing all enemies being the focus, there are instead is a special type of enemy which appears in the room. Multiple of these will spawn and the goal is to kill all of them within an allotted time limit. The room ends either by killing all of them or when time runs out. Other enemy types can appear in these rooms, but they only serve as distractions/obstacles and will die automatically when the room is finished.
-
-The "hunted" enemy type should be small, nimble, cowardly, and emit a glow to be easy to spot.
-
 #### Boss 
 Very similar to a Combat room, but contains a singular but very powerful and dangerous Boss enemy. These rooms will be highly desirable meaning players will likely be racing to reach a Boss room before others do. These rooms will not spawn near the center of the dungeon. If we have item tiers, this room will give a high-tier item.
 
@@ -36,8 +31,13 @@ Room with a free item in it, no extra fluff.
 #### Health Shrine
 Peaceful room which restores the players HP (if we have Mana, then restore that also).
 
-#### Scavenger Hunt
-Rooms with an item hidden inside some object, in order to find it you have to destroy objects until you find it.
+#### Scavenger Hunt (Boxes)
+Rooms with an item hidden inside some object, in order to find it you have to destroy objects until you find it. Some boxes will have different things (Bombs, weak enemies?)
+
+#### Scavenger Hunt (Enemies)
+Within these rooms there will be a group of special enemies that try to run away from the player. Only one of them has a reward that must be killed to get it (not sure if/how the specific one with the reward should be indicated).
+
+The "hunted" enemy type should be small, nimble, cowardly, and emit a glow to be easy to spot.
 
 #### RNGesus Shrine
 Room which some sort of shrine triggers some random effect, does not always give a reward, the effect might apply to other rooms in the dungeon.
