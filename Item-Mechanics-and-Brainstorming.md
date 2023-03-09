@@ -45,6 +45,6 @@ Here's a current list of all planned/brainstormed items, list is very subject to
 
 This list is not complete / final so feel free to ask about any of these items or add more potential ones to the list
 
-
+Possible way to break up items and itembuffs: https://www.youtube.com/watch?v=LcizwQ7ogGA
 
 
