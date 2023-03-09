@@ -50,9 +50,8 @@ Room which some sort of shrine triggers some random effect, does not always give
 
 ## Traps
 
-- mines
-- spikes out of the ground?
-- platformer with change of getting crushed like in super mario bros
-- bricks fall out of the ceiling onto players
-- platforms that fall when the player steps on them or if the player stays longer than x seconds.
-- 
+- Proximity Mines
+- Timed Ground Spikes
+- Timed Wall Spikes/Spears
+- Collapsing Platforms
+- Spinning Spike Columns 
