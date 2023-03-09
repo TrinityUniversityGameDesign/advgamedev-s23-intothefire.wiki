@@ -26,14 +26,19 @@ Here's a current list of all planned/brainstormed items, list is very subject to
 * make attacks have more ranged
 * Make attacks do damage over time
 * make each attack have multiple swings (one swing has a sword and a slightly delayed ghost sword behind it)
-* make attacks slow enemys
+* make attacks slow enemies
 * make attacks do less knockback
 * make your jump leave a poison pool / one time dmg source on the ground
 * Greek fire- leave fire trail behind you
-* Orbiting buzzsaw
+* Orbiting Buzzsaw
 * Size up/down 
 * Slime trail to make other players slip and slide
 * Slime attack- on swiping at other players, causes other player’s screen to be slimed
+* Turbo Gravity- other players experience higher gravity occasionally 
+* Fishbowl- players experience fisheye vision 
+* Landing a heavy attack spawns a random enemy
+* 
+
 
 
 
