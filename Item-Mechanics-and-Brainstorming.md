@@ -37,7 +37,7 @@ Here's a current list of all planned/brainstormed items, list is very subject to
 * Turbo Gravity- other players experience higher gravity occasionally 
 * Fishbowl- players experience fisheye vision 
 * Landing a heavy attack spawns a random enemy
-* 
+* Cat ears (can climb walls)
 
 
 
