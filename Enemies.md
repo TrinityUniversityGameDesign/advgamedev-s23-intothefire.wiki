@@ -37,7 +37,7 @@ Enemy which scatters poisonous gunk on the ground that damages you if you step i
 Easier variant of Gunker whose gunk only slows you down without dealing damage.
 
 ### Reward Coward
-Only appears in Hunter rooms, and acts as the room's objective. Small, cowardly, harmless, and agile. Glows in the dark to be easy to spot.
+Only appears in Scavenger Hunt rooms, and acts as the room's objective if they do appear. Small, cowardly, harmless, and agile. Glows in the dark to be easy to spot.
 
 ### The Reaper
 Only appears in Survival rooms, acting as the primary hazard. Slow and invulnerable. Has both ranged and melee attacks to keep the player on their toes, maybe could speed up the lower the timer goes.
