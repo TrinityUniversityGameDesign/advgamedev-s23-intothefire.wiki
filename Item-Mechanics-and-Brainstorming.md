@@ -29,6 +29,13 @@ Here's a current list of all planned/brainstormed items, list is very subject to
 * make attacks slow enemys
 * make attacks do less knockback
 * make your jump leave a poison pool / one time dmg source on the ground
+* Greek fire- leave fire trail behind you
+* Orbiting buzzsaw
+* Size up/down 
+* Slime trail to make other players slip and slide
+* Slime attack- on swiping at other players, causes other player’s screen to be slimed
+
+
 
 This list is not complete / final so feel free to ask about any of these items or add more potential ones to the list
 
