@@ -49,5 +49,4 @@ Labyrinth events are periodic events that take place on a global scale, impactin
 * Power-Up for health and buffs -- Added by Larry
 
 ## Trial Room Specification
-[[Trial Rooms]]
-Trial rooms have a number of factors that are consistent throughout the trial rooms. Difficulty increases as players delve toward the center of the labyrinth. Trial rooms lock upon entering, forbidding other players from entering until it is completed. Once a trial is completed, no other player can access that room. 
+[[Trial Rooms]] have a number of factors that are consistent throughout the trial rooms. Difficulty increases as players delve toward the center of the labyrinth. Trial rooms lock upon entering, forbidding other players from entering until it is completed. Once a trial is completed, no other player can access that room. 
