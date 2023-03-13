@@ -12,11 +12,13 @@ Into the Fire is a couch co-op casual multiplayer roguelite game that prides its
 * Lobby
 * Paused
 * GameOver
-* Event_In_Progress
+* SideEvent
+* EndScreen
 
 **Global Events**
-* Begin_Side_Event
-* End_Side_Event
+* DemoEvent
+* SideEventBegin
+* LabyrinthExploreBegin
 
 # Table of Contents
 
