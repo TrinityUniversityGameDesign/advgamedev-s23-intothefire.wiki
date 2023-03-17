@@ -16,6 +16,7 @@ Into the Fire is a couch co-op casual multiplayer roguelite game that prides its
 * EndScreen
 
 **Global Events**
+
 Add Listeners by doing `GameManager.Instance.<EventName>.AddListener(EventYouWantToCallOnInvoke)`
 
 * DemoEvent
