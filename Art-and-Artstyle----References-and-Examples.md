@@ -8,6 +8,7 @@ In terms of character theming and what ideas we can use for a player, go wild wi
 Current character ideas are: Stereotypical Indiana Jones explorer character, Skeleton, Temple Native, Horribly lost and skittish Anthropologist, a Satyr (bc labyrinths and minotaurs), and a buff lady (theme tbd).
 
 ![image](https://user-images.githubusercontent.com/34066409/223495184-e3a88a3a-892b-47c6-975c-32d783ce8f34.png)
+![image](https://user-images.githubusercontent.com/34066409/226691064-59bf95dd-75c1-4533-acd2-5aadab96b0e8.png)
 ![image](https://user-images.githubusercontent.com/34066409/223495264-5e348634-783c-4895-ab91-7bb7b83efd89.png)
 ![image](https://user-images.githubusercontent.com/34066409/223495411-c3783fcc-4c12-47af-a563-360c7b30cdb6.png)
 ![image](https://user-images.githubusercontent.com/34066409/223495884-aed2d713-6be1-4592-86dc-4241a493a127.png)
