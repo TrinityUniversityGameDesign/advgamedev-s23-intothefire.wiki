@@ -37,6 +37,8 @@ Add Listeners by doing `GameManager.Instance.<EventName>.AddListener(EventYouWan
 
 [[Trial Rooms]]
 
+[[Enemies]]
+
 [[Player Actions]]
 
 [[Player Advancement]]
